@@ -12,11 +12,11 @@ public class RoleService {
         this.repository = repository;
     }
 
-    public List<Role> getRoles(){
-        return repository.getRoles();
+    public List<Role> findAll(){
+        return repository.findAll();
     }
 
-    public List<Role> getByName(String name){
+    public List<Role> findByName(String name){
         return null;
     }
 }

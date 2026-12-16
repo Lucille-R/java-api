@@ -15,6 +15,6 @@ public class RoleController implements HttpHandler {
 
     @Override
     public void handle(HttpExchange exchange) throws IOException {
-        Json.send(exchange, 200, service.getRoles());
+        Json.send(exchange, 200, service.findAll());
     }
 }

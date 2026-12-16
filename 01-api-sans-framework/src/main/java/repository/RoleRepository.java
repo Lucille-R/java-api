@@ -15,7 +15,7 @@ public class RoleRepository {
         roles.add(new Role("priest", "heals and protects allies"));
     }
 
-    public List<Role> getRoles() {
+    public List<Role> findAll() {
         return roles;
     }
 }

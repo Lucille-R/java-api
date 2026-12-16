@@ -17,7 +17,7 @@ public class HeroRepository {
         heroes.add(new Hero("Lancelot", "warrior", 15));
     }
 
-    public  List<Hero> getHeroes() {
+    public  List<Hero> findAll() {
         return heroes;
     }
 
