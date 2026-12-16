@@ -32,8 +32,9 @@ public class HealthController implements HttpHandler {
         String name = UtilsController.readName(query);
         // 1 name = lucie
         // 3 name = null
-        if(name == null){
+        if(name == null) {
             Json.send(exchange, 400, Map.of("status", "Filtre inconnu : " + query));
+            return;
         }
 
         Json.send(exchange, 200, Map.of("status", service.status(name)));
