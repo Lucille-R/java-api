@@ -14,12 +14,12 @@ import java.net.InetSocketAddress;
 public class Main {
     static void main() throws IOException {
         HttpServer server = HttpServer.create(new InetSocketAddress(8080), 0);
-        HealthService serviceHealth = new HealthService();
+        HealthService healthService = new HealthService();
         HeroService heroService = new HeroService(new HeroRepository());
         RoleService roleService = new RoleService(new RoleRepository());
-        server.createContext("/health", new HealthController(serviceHealth));
-        server.createContext("/hero", new HeroController(heroService));
-        server.createContext("/role", new RoleController(roleService));
+        server.createContext("/health", new HealthController(healthService));
+        server.createContext("/heroes", new HeroController(heroService));
+        server.createContext("/roles", new RoleController(roleService));
         server.start();
     }
 }
